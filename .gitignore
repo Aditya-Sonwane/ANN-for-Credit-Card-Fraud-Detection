@@ -1,0 +1,14 @@
+# Data (download from Kaggle)
+data/raw/*
+!data/raw/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+.DS_Store
+.vscode/
+.idea/
